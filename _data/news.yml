@@ -1,0 +1,11 @@
+# Newest first. Only the first `news_limit` items (see _config.yml) are shown.
+- date: Aug 2026
+  text: 'I joined Systems Research@Google (SRG) as a Systems Research Engineer!'
+- date: May 2026
+  text: 'I successfully defended my Ph.D. thesis, "Data Systems Architecture and Tuning in the Generative AI Era", at Cornell University!'
+- date: Jun 2025
+  text: 'My proposal "SwellDB: GenAI-Native Query Processing via On-the-Fly Table Generation" was accepted at the VLDB 2025 PhD Workshop!'
+- date: Jun 2025
+  text: 'Our paper "Rethinking Federated Query Optimization: From Laptops to Data Warehouses" was accepted at CDMS @ VLDB 2025!'
+- date: May 2025
+  text: 'I am joining the Gray Systems Lab at Microsoft as a Research Intern this summer!'

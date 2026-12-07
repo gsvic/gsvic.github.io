@@ -1,14 +1,15 @@
 # Basic Information 
 title: Victor Giannakouris
-position: Ph.D. Candidate
-affiliation: Cornell University
-email: vg292 (at) cornell.edu
+position: Systems Research Engineer
+affiliation: Google
+affiliation_link: https://aiinfra.google/srg/
+email: giannakouris.victor (at) gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: llms databases
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+description: Victor Giannakouris, Systems Research Engineer at Google (Systems Research@Google), working on LLM-powered data systems and query optimization.
+canonical: https://gsvic.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -20,9 +21,9 @@ linkedin: https://www.linkedin.com/in/vgian
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/avatar.png
+avatar: ./assets/img/avatar.jpg
 favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+favicon_dark: ./assets/img/favicon.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
@@ -51,3 +52,6 @@ exclude:
   - LICENSE
   - minimal-light.gemspec
   - html_source_file/
+
+# Number of news items shown on the homepage
+news_limit: 5

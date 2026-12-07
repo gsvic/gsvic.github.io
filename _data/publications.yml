@@ -1,52 +1,68 @@
+# venue: short tag shown on the left.  summary: optional one-line description.
 main:
   - title: "SwellDB: GenAI-Native Query Processing via On-the-Fly Table Generation"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
-    conference: VLDB 2025, PhD Workshop
-    pdf: https://github.com/gsvic/gsvic.github.io/blob/gh-pages/papers/SwellDB_VLDB_PhD_Workshop_2025.pdf
+    venue: VLDB 2025
+    conference: VLDB 2025 PhD Workshop
+    pdf: papers/SwellDB_VLDB_PhD_Workshop_2025.pdf
 
   - title: "Rethinking Pluggable Federated Query Optimization: From Laptops to Data Warehouses"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
+    venue: CDMS 2025
     conference: CDMS @ VLDB 2025
-    pdf: https://github.com/gsvic/gsvic.github.io/blob/gh-pages/papers/Dingo_VLDB_2025.pdf
+    pdf: papers/Dingo_VLDB_2025.pdf
 
   - title: "SwellDB: Dynamic Query-Driven Table Generation with Large Language Models"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
+    venue: SIGMOD 2025
     conference: SIGMOD 2025
-#    conference_short:
+    summary: A GenAI-native data system that generates tables on the fly using LLMs.
     pdf: https://dl.acm.org/doi/abs/10.1145/3722212.3725136
     code: https://github.com/SwellDB/SwellDB
-#    image: ./assets/img/teaser_example_2.png
-#    notes: Early Accept
 
   - title: "λ-Tune: Harnessing Large Language Models for Automated Database System Tuning"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
+    venue: SIGMOD 2025
     conference: SIGMOD 2025
-#    conference:
+    summary: Uses LLMs to analyze a SQL workload and generate complete database configuration scripts.
     pdf: https://dl.acm.org/doi/pdf/10.1145/3709652
     code: https://github.com/gsvic/lambda-tune
 
-  - title: "Demonstrating λ-tune: Exploiting large language models for workload-adaptive database system tuning"
+  - title: "Demonstrating λ-Tune: Exploiting Large Language Models for Workload-Adaptive Database System Tuning"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
+    venue: SIGMOD 2024
     conference: SIGMOD 2024
     pdf: https://par.nsf.gov/servlets/purl/10577785
     code: https://github.com/gsvic/lambda-tune
 
   - title: "DBG-PT: A Large Language Model Assisted Query Performance Regression Debugger"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
+    venue: VLDB 2024
     conference: VLDB 2024
+    summary: Compares a regressed query plan with a previously efficient one and recommends workarounds.
     pdf: https://dl.acm.org/doi/abs/10.14778/3685800.3685869
 
   - title: "Building Learned Federated Query Optimizers"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
+    venue: VLDB 2022
     conference: VLDB 2022
     pdf: https://par.nsf.gov/servlets/purl/10377801
 
   - title: "Cost-Effective, Workload-Adaptive Migration of Big Data Applications to the Cloud"
     authors: <strong>Victor Giannakouris</strong>, Alejandro Fernandez, Alkis Simitsis, Shivnath Babu
+    venue: SIGMOD 2019
     conference: SIGMOD 2019
     pdf: https://dl.acm.org/doi/abs/10.1145/3299869.3320240
 
-  - title: "MuSQLE: Distributed SQL query execution over multiple engine environments"
+  - title: "MuSQLE: Distributed SQL Query Execution over Multiple Engine Environments"
     authors: <strong>Victor Giannakouris</strong>, Nikolaos Papailiou, Dimitrios Tsoumakos, Nectarios Kozyris
+    venue: BigData 2016
     conference: IEEE BigData 2016
     pdf: http://www.cslab.ece.ntua.gr/~dtsouma/index_files/musqle_bigdata.pdf
+
+  - title: "A Sample Index for MonetDB"
+    authors: <strong>Victor Giannakouris</strong>
+    venue: M.Sc. Thesis
+    conference: M.Sc. Thesis, National and Kapodistrian University of Athens, 2021
+    summary: An index that accelerates MonetDB's SAMPLE operator using random number generation and min-heaps.
+    pdf: https://pergamos.lib.uoa.gr/uoa/dl/object/2942814/file.pdf

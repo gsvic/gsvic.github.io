@@ -1,5 +1,12 @@
 # venue: short tag shown on the left.  summary: optional one-line description.
 main:
+  - title: "Breaking Database Lock-in: Agentic Regeneration of High Performance Storage Readers for Database Bypass"
+    authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
+    venue: AIDB 2026
+    conference: AIDB @ VLDB 2026
+    summary: Jailbreak bypasses the database engine, reading storage files directly into in-memory columnar buffers for fast analytics.
+    pdf: https://arxiv.org/abs/2607.07696
+
   - title: "SwellDB: GenAI-Native Query Processing via On-the-Fly Table Generation"
     authors: <strong>Victor Giannakouris</strong>, Immanuel Trummer
     venue: VLDB 2025

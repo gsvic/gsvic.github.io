@@ -1,6 +1,8 @@
 # Newest first. Only the first `news_limit` items (see _config.yml) are shown.
 - date: Aug 2026
   text: 'I joined Systems Research@Google (SRG) as a Systems Research Engineer!'
+- date: Jul 2026
+  text: 'Our paper "Breaking Database Lock-in: Agentic Regeneration of High Performance Storage Readers for Database Bypass" will be presented at AIDB 2026, co-located with VLDB!'
 - date: May 2026
   text: 'I successfully defended my Ph.D. thesis, "Data Systems Architecture and Tuning in the Generative AI Era", at Cornell University!'
 - date: Jun 2025
